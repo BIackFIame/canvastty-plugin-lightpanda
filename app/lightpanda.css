@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; font: 13px/1.45 system-ui, sans-serif; }
+body { margin: 0; padding: 10px 14px 40px; }
+h1 { font-size: 15px; margin: 0 0 6px; }
+h2 { font-size: 13px; margin: 16px 0 4px; }
+p { margin: 4px 0; }
+.lead, .muted, .note, .notes p { opacity: 0.8; }
+.path { font-family: ui-monospace, monospace; font-size: 12px; word-break: break-all; }
+.error { color: #c0392b; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+.field { display: flex; flex-direction: column; gap: 2px; margin: 8px 0 2px; font-size: 12px; }
+.field input { font: inherit; padding: 3px 6px; width: 100%; box-sizing: border-box; }
+.check { display: block; margin: 6px 0; font-size: 12px; }
+select, button, input { font: inherit; }
+.process--running { color: #1e8449; }
+.process--failed, .process--backoff { color: #b9770e; }
+.progress { font-size: 12px; }
+.notes { margin-top: 14px; padding-top: 6px; border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); font-size: 12px; }
+.status { display: block; position: fixed; bottom: 6px; left: 14px; right: 14px; font-size: 12px; }

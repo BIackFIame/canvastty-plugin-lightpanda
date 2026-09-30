@@ -1,0 +1,76 @@
+{
+  "apiVersion": 2,
+  "id": "canvastty-lightpanda",
+  "name": "CanvasTTY Lightpanda",
+  "version": "0.1.0",
+  "description": "Opens agents' background browser tabs in Lightpanda, a headless browser that used about 4.6 times less CPU and about a tenth of Chromium's memory per page in our measurements. You install Lightpanda from its official release (pinned version, SHA-256 checked) or point to your own binary; telemetry is always off. Screenshots, bot checks, pages it cannot read, a crash, or showing the tab move it to Chromium by itself. Your own tabs always use Chromium.",
+  "description.ru": "Открывает фоновые вкладки агентов в Lightpanda — headless-браузере, который в наших замерах тратил примерно в 4,6 раза меньше CPU и около десятой части памяти Chromium на страницу. Lightpanda вы устанавливаете из официального релиза (закреплённая версия, проверка SHA-256) или указываете свой бинарник; телеметрия всегда выключена. Скриншот, проверка на бота, страница, которую он не прочитал, падение или показ вкладки сами переводят её в Chromium. Ваши собственные вкладки всегда в Chromium.",
+  "author": "CanvasTTY contributors",
+  "permissions": [
+    "browser:engine"
+  ],
+  "coreFiles": [
+    {
+      "path": "README.md",
+      "bytes": 6537,
+      "sha256": "bbdf0abffb49e95ead9521a161f752ae9597491a8093feff9f8116a496d97bf7"
+    },
+    {
+      "path": "README.ru.md",
+      "bytes": 10255,
+      "sha256": "d4c7a37010a9cddcc0196b79eeea2fa7da4987238a9e8699cf91fae37d09ecfb"
+    },
+    {
+      "path": "services/lightpanda.mjs",
+      "bytes": 31735,
+      "sha256": "11c6b63d84e93648ac444ee2e9b015f7980bbbbf18de5794cdca92a68fb0e479"
+    },
+    {
+      "path": "app/lightpanda.html",
+      "bytes": 491,
+      "sha256": "0480ed7bc5004bfedd62e5db49ed7c2015ebfc511da7e52a20bb9a1493e3f055"
+    },
+    {
+      "path": "app/lightpanda.js",
+      "bytes": 16094,
+      "sha256": "99da66e9c92c33363fb5bcdb6b7a1a99bc338449e03e7ae8b598f3f734b7aafd"
+    },
+    {
+      "path": "app/lightpanda.css",
+      "bytes": 1122,
+      "sha256": "72939026975a3aa01185f4f7431e9d9432ed85022317d3fc2d1ade94ce8002fb"
+    }
+  ],
+  "services": [
+    {
+      "id": "engine",
+      "title": "Lightpanda engine",
+      "description": "Runs one lightpanda serve process on 127.0.0.1 for agents' background tabs, telemetry off; installs Lightpanda on request.",
+      "entry": "services/lightpanda.mjs",
+      "browserEngine": {
+        "id": "lightpanda",
+        "title": "Lightpanda",
+        "description": "Headless browser for reading pages in the background; no real layout, so clicks go through the DOM.",
+        "layout": false
+      }
+    }
+  ],
+  "contributions": [
+    {
+      "id": "settings",
+      "kind": "canvas-app",
+      "title": "Lightpanda",
+      "description": "Install Lightpanda, choose when agents use it, and see the engine's state.",
+      "entry": "app/lightpanda.html",
+      "defaultSize": {
+        "width": 640,
+        "height": 620
+      },
+      "minSize": {
+        "width": 380,
+        "height": 320
+      }
+    }
+  ],
+  "settingsContribution": "settings"
+}
