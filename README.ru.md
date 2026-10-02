@@ -4,7 +4,7 @@
 
 Плагин CanvasTTY, который открывает фоновые вкладки агентов в [Lightpanda](https://github.com/lightpanda-io/browser) — headless-браузере, который читает страницы с гораздо меньшими затратами CPU и памяти, чем Chromium. Вкладки, которые открываете вы, и вкладки, на которые вы смотрите, всегда работают в Chromium.
 
-Нужен CanvasTTY с точкой расширения для браузерных движков (`browser:engine`, после 1.7.0).
+Нужен CanvasTTY с точкой расширения для браузерных движков (`browser:engine`, после 1.7.0), она предложена в [howdeploy/CanvasTTY#119](https://github.com/howdeploy/CanvasTTY/pull/119). Пока её не приняли, соберите CanvasTTY из этой ветки.
 
 ## Что делает
 

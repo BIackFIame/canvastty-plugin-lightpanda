@@ -4,7 +4,7 @@
 
 A CanvasTTY plugin that opens agents' background browser tabs in [Lightpanda](https://github.com/lightpanda-io/browser), a headless browser that reads pages with much less CPU and memory than Chromium. Tabs you open, and tabs you look at, always use Chromium.
 
-It needs a CanvasTTY with the browser-engine extension point (`browser:engine`, after 1.7.0).
+It needs a CanvasTTY with the browser-engine extension point (`browser:engine`, after 1.7.0), proposed in [howdeploy/CanvasTTY#119](https://github.com/howdeploy/CanvasTTY/pull/119). Until that is merged, build CanvasTTY from that branch.
 
 ## What it does
 
