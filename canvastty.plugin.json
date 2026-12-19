@@ -2,7 +2,7 @@
   "apiVersion": 2,
   "id": "canvastty-lightpanda",
   "name": "CanvasTTY Lightpanda",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Opens agents' background browser tabs in Lightpanda, a headless browser that used about 4.6 times less CPU and about a tenth of Chromium's memory per page in our measurements. You install Lightpanda from its official release (pinned version, SHA-256 checked) or point to your own binary; telemetry is always off. Screenshots, bot checks, pages it cannot read, a crash, or showing the tab move it to Chromium by itself. Your own tabs always use Chromium.",
   "description.ru": "Открывает фоновые вкладки агентов в Lightpanda — headless-браузере, который в наших замерах тратил примерно в 4,6 раза меньше CPU и около десятой части памяти Chromium на страницу. Lightpanda вы устанавливаете из официального релиза (закреплённая версия, проверка SHA-256) или указываете свой бинарник; телеметрия всегда выключена. Скриншот, проверка на бота, страница, которую он не прочитал, падение или показ вкладки сами переводят её в Chromium. Ваши собственные вкладки всегда в Chromium.",
   "author": "CanvasTTY contributors",
@@ -12,13 +12,13 @@
   "coreFiles": [
     {
       "path": "README.md",
-      "bytes": 7108,
-      "sha256": "e07d0c80bfe46bc88551b1733df7967df755885c98980c905f8a17fb5b7af524"
+      "bytes": 7518,
+      "sha256": "350ec451eb7a67b86c49ad4d7e2ac579ec449ed32707c39bd0eacd1f37d68c27"
     },
     {
       "path": "README.ru.md",
-      "bytes": 11046,
-      "sha256": "2c17a8c7f4a44ab82cc6d97ca34abb4468c7753aea1d97c079b08bc1b1679682"
+      "bytes": 11616,
+      "sha256": "f886afbdd07ecf6be5f8bf228d59e96ef3abb9f061c5683b7ea217b612e99fef"
     },
     {
       "path": "services/lightpanda.mjs",
@@ -72,5 +72,8 @@
       }
     }
   ],
-  "settingsContribution": "settings"
+  "settingsContribution": "settings",
+  "platforms": [
+    "canvastty"
+  ]
 }
