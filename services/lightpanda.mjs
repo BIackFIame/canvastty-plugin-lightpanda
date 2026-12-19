@@ -775,6 +775,10 @@ process.on("exit", () => service?.kill());
 process.on("SIGTERM", () => process.exit(0));
 process.on("SIGINT", () => process.exit(0));
 serve({
+  exit: (code) => {
+    if (!service) process.exit(code);
+    void service.stop().then(() => process.exit(code), () => process.exit(1));
+  },
   onInitialize: async (params, host) => {
     if (typeof params.dataDir !== "string") throw new Error("CanvasTTY gave no data folder.");
     const created = new LightpandaService({ host, dataDir: params.dataDir });

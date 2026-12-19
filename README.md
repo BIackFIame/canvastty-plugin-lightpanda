@@ -84,3 +84,16 @@ CANVASTTY_REPO=/path/to/CanvasTTY npm test   # also checks the manifest and the 
 ## License
 
 MIT, see [LICENSE](LICENSE). Lightpanda itself is AGPL-3.0 and is not part of this repository.
+
+## Verify a checkout
+
+From the repository root with Node.js 24, run the focused check or the full suite.
+
+```sh
+# Test with the bundled fake engine
+node --experimental-strip-types --test tests/service.test.mjs
+
+npm test
+```
+
+After editing source files or either README, run `npm install`, then `npm run build` and repeat `npm test`. The build refreshes file sizes and SHA-256 digests in the [manifest](canvastty.plugin.json).

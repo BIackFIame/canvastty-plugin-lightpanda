@@ -84,3 +84,16 @@ CANVASTTY_REPO=/путь/к/CanvasTTY npm test   # ещё проверяет м�
 ## Лицензия
 
 MIT, см. [LICENSE](LICENSE). Сам Lightpanda — AGPL-3.0 и в этот репозиторий не входит.
+
+## Проверка из исходников
+
+В корне репозитория с Node.js 24 выполните одну проверку или весь набор тестов.
+
+```sh
+# Проверка с тестовым движком
+node --experimental-strip-types --test tests/service.test.mjs
+
+npm test
+```
+
+После правки исходников или README выполните `npm install`, затем `npm run build` и повторите `npm test`. Сборка обновляет размеры файлов и SHA-256 в [манифесте](canvastty.plugin.json).

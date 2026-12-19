@@ -12,18 +12,18 @@
   "coreFiles": [
     {
       "path": "README.md",
-      "bytes": 6537,
-      "sha256": "bbdf0abffb49e95ead9521a161f752ae9597491a8093feff9f8116a496d97bf7"
+      "bytes": 7108,
+      "sha256": "e07d0c80bfe46bc88551b1733df7967df755885c98980c905f8a17fb5b7af524"
     },
     {
       "path": "README.ru.md",
-      "bytes": 10255,
-      "sha256": "d4c7a37010a9cddcc0196b79eeea2fa7da4987238a9e8699cf91fae37d09ecfb"
+      "bytes": 11046,
+      "sha256": "2c17a8c7f4a44ab82cc6d97ca34abb4468c7753aea1d97c079b08bc1b1679682"
     },
     {
       "path": "services/lightpanda.mjs",
-      "bytes": 31735,
-      "sha256": "11c6b63d84e93648ac444ee2e9b015f7980bbbbf18de5794cdca92a68fb0e479"
+      "bytes": 31877,
+      "sha256": "b40c11c7e0455a32eb7fceece9d44ff00c7465312fd7dea2199b729a7bad68b3"
     },
     {
       "path": "app/lightpanda.html",
