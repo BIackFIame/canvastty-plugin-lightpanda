@@ -1,10 +1,14 @@
 # CanvasTTY Lightpanda
 
+**Установка в [CanvasTTY 2.0.0](https://github.com/howdeploy/CanvasTTY/releases/tag/v2.0.0)** · Плагин 0.1.1 · API v2
+
+В разделе **Настройки → Плагины** вставьте `https://github.com/BIackFIame/canvastty-plugin-lightpanda`. Проверьте разрешения перед установкой. Для запуска сервиса отдельно подтвердите доверие к нативному коду в настройках агентов.
+
+API браузерных движков уже включён в релиз через [#119](https://github.com/howdeploy/CanvasTTY/pull/119). Пересобирать ядро не нужно.
+
 [English](README.md) · [Русский](README.ru.md)
 
 Плагин CanvasTTY, который открывает фоновые вкладки агентов в [Lightpanda](https://github.com/lightpanda-io/browser) — headless-браузере, который читает страницы с гораздо меньшими затратами CPU и памяти, чем Chromium. Вкладки, которые открываете вы, и вкладки, на которые вы смотрите, всегда работают в Chromium.
-
-Нужен CanvasTTY с точкой расширения для браузерных движков (`browser:engine`, после 1.7.0), она предложена в [howdeploy/CanvasTTY#119](https://github.com/howdeploy/CanvasTTY/pull/119). Пока её не приняли, соберите CanvasTTY из этой ветки.
 
 ## Что делает
 
@@ -97,3 +101,9 @@ npm test
 ```
 
 После правки исходников или README выполните `npm install`, затем `npm run build` и повторите `npm test`. Сборка обновляет размеры файлов и SHA-256 в [манифесте](canvastty.plugin.json).
+
+Для проверки с кодом релиза укажите путь к локальной копии CanvasTTY на теге `v2.0.0`.
+
+```sh
+CANVASTTY_REPO=/path/to/CanvasTTY npm test
+```

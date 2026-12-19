@@ -1,7 +1,7 @@
 {
   "license": "MIT",
   "name": "canvastty-plugin-lightpanda",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "CanvasTTY plugin: Lightpanda, a headless browser the person installs, as a lighter engine for agents' background browser tabs, with automatic fallback to Chromium.",

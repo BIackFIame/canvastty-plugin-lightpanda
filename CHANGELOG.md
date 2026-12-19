@@ -1,8 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
-Requires a CanvasTTY core with the browser-engine extension point (`browser:engine`): the release after 1.7.0.
+- Target CanvasTTY 2.0.0, declare the CanvasTTY platform and document installation and integration checks.
+- The browser engine API shipped in [#119](https://github.com/howdeploy/CanvasTTY/pull/119). No core rebuild is needed.
+
+## Earlier development notes
 
 ### 0.1.0
 

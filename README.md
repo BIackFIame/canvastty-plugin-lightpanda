@@ -1,10 +1,14 @@
 # CanvasTTY Lightpanda
 
+**Install in [CanvasTTY 2.0.0](https://github.com/howdeploy/CanvasTTY/releases/tag/v2.0.0)** · Plugin 0.1.1 · API v2
+
+In **Settings → Plugins**, paste `https://github.com/BIackFIame/canvastty-plugin-lightpanda` and choose **Inspect**. Review the permissions before installing. To start the service, review its native code separately under **Settings → Agents → Extension native code**.
+
+The browser engine API shipped in [#119](https://github.com/howdeploy/CanvasTTY/pull/119). No core rebuild is needed.
+
 [English](README.md) · [Русский](README.ru.md)
 
 A CanvasTTY plugin that opens agents' background browser tabs in [Lightpanda](https://github.com/lightpanda-io/browser), a headless browser that reads pages with much less CPU and memory than Chromium. Tabs you open, and tabs you look at, always use Chromium.
-
-It needs a CanvasTTY with the browser-engine extension point (`browser:engine`, after 1.7.0), proposed in [howdeploy/CanvasTTY#119](https://github.com/howdeploy/CanvasTTY/pull/119). Until that is merged, build CanvasTTY from that branch.
 
 ## What it does
 
@@ -97,3 +101,9 @@ npm test
 ```
 
 After editing source files or either README, run `npm install`, then `npm run build` and repeat `npm test`. The build refreshes file sizes and SHA-256 digests in the [manifest](canvastty.plugin.json).
+
+To run integration checks, point to a local CanvasTTY checkout at tag `v2.0.0`.
+
+```sh
+CANVASTTY_REPO=/path/to/CanvasTTY npm test
+```
